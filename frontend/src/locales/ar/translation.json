@@ -1,0 +1,168 @@
+{
+  "common": {
+    "logout": "تسجيل الخروج",
+    "account": "الحساب",
+    "search": "بحث...",
+    "darkMode": "تبديل الوضع الداكن",
+    "toggleSidebar": "تبديل الشريط الجانبي",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "back": "رجوع",
+    "loading": "جار التحميل...",
+    "noAccount": "ليس لديك حساب؟",
+    "createAccount": "إنشاء حساب"
+  },
+  "login": {
+    "tagline": "ابدأ مسيرتك المهنية اليوم",
+    "headingPre": "أطلق",
+    "headingAccent": "مسيرتك",
+    "headingPost": "المهنية اليوم.",
+    "description": "المنصة المتميزة لربط الطلاب الطموحين بالشركات المبتكرة.",
+    "feature1": "اتفاقيات تدريب آمنة ومعتمدة.",
+    "feature2": "عملية توظيف متسارعة.",
+    "feature3": "متابعة أكاديمية في الوقت الفعلي.",
+    "welcomeBack": "مرحباً بعودتك",
+    "subtitle": "أدخل بيانات الدخول للوصول إلى مساحتك.",
+    "email": "البريد الإلكتروني",
+    "emailPlaceholder": "name@university.edu",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "password": "كلمة المرور",
+    "passwordRequired": "كلمة المرور مطلوبة",
+    "forgotPassword": "نسيت؟",
+    "submit": "تسجيل الدخول",
+    "submitting": "جار الدخول...",
+    "noAccount": "ليس لديك حساب؟",
+    "createAccount": "إنشاء حساب",
+    "errorProfileLoad": "تم التحقق، لكن فشل تحميل بيانات الملف الشخصي.",
+    "errorLogin": "فشل تسجيل الدخول. يرجى التحقق من بيانات الدخول."
+  },
+  "nav": {
+    "principal": "الرئيسية",
+    "supervision": "الإشراف",
+    "administration": "الإدارة",
+    "gestion": "الإدارة",
+    "compte": "الحساب",
+    "student": {
+      "profile": "ملفي الشخصي",
+      "offers": "تصفح العروض",
+      "applications": "طلباتي",
+      "internship": "تدريبي",
+      "favorites": "المفضلة",
+      "evaluations": "التقييمات والتقارير",
+      "security": "الأمان",
+      "help": "المساعدة والدعم"
+    },
+    "company": {
+      "profile": "ملفي الشخصي",
+      "offers": "إدارة العروض",
+      "applications": "الطلبات",
+      "interns": "المتدربون",
+      "absences": "الغيابات",
+      "conventions": "الاتفاقيات",
+      "evaluations": "التقييمات",
+      "password": "كلمة المرور"
+    },
+    "chief": {
+      "overview": "نظرة عامة",
+      "conventions": "التحقق من الاتفاقيات",
+      "interns": "دليل المتدربين",
+      "reports": "التقارير",
+      "absences": "الغيابات",
+      "guide": "الدليل الإداري",
+      "profile": "ملفي الشخصي"
+    },
+    "admin": {
+      "overview": "نظرة عامة",
+      "chiefs": "إدارة الرؤساء",
+      "users": "المستخدمون",
+      "offers": "مراجعة العروض",
+      "evaluations": "تدقيق التقييمات",
+      "logs": "سجل النشاط",
+      "settings": "الإعدادات"
+    }
+  },
+  "dashboard": {
+    "morning": "صباح الخير",
+    "afternoon": "مساء الخير",
+    "evening": "مساء الخير",
+    "nextSteps": "الخطوات التالية",
+    "tip": "نصيحة اليوم",
+    "tipText": "السيرة الذاتية المحدّثة ترفع نسبة الرد بنسبة 60٪. تذكر مراجعة مستنداتك!",
+    "noRecords": "لا توجد سجلات حديثة للعرض.",
+    "explore": "استكشف internHub",
+    "spaces": {
+      "student": "فضاء الطالب",
+      "company": "فضاء المجنّد",
+      "chief": "الفضاء الأكاديمي",
+      "admin": "الإدارة"
+    },
+    "student": {
+      "subtitle": "تتبع طلباتك وابحث عن فرصتك القادمة.",
+      "activityTitle": "نشاط الطلبات",
+      "stats": {
+        "applications": "الطلبات",
+        "applicationsSubtext": "الطلبات النشطة",
+        "favorites": "المفضلة",
+        "favoritesSubtext": "العروض المحفوظة",
+        "profile": "الملف الشخصي",
+        "profileSubtext": "نسبة الاكتمال"
+      },
+      "steps": {
+        "uploadCV": "رفع السيرة الذاتية (PDF)",
+        "applyOffers": "التقديم على العروض",
+        "completeProfile": "إكمال ملفك الشخصي"
+      }
+    },
+    "company": {
+      "subtitle": "إليك حالة عروضك وخط أنابيب المواهب.",
+      "activityTitle": "النشاط الأخير",
+      "stats": {
+        "offers": "عروضي",
+        "offersSubtext": "الوظائف النشطة",
+        "applications": "الطلبات",
+        "applicationsSubtext": "عبر جميع العروض",
+        "toReview": "للمراجعة",
+        "toReviewSubtext": "تحتاج انتباهك"
+      },
+      "steps": {
+        "publishOffer": "نشر عرض جديد",
+        "reviewApplications": "مراجعة الطلبات",
+        "checkProfile": "التحقق من ملف الشركة"
+      }
+    },
+    "chief": {
+      "subtitle": "إليك حالة قسمك والاتفاقيات المعلقة.",
+      "activityTitle": "الأحداث الأكاديمية",
+      "stats": {
+        "conventions": "الاتفاقيات",
+        "conventionsSubtext": "في القسم",
+        "pending": "قيد الانتظار",
+        "pendingSubtext": "للتحقق",
+        "active": "التدريبات النشطة",
+        "activeSubtext": "قيد التنفيذ"
+      },
+      "steps": {
+        "validateConventions": "التحقق من الاتفاقيات",
+        "reviewReports": "مراجعة التقارير",
+        "checkStats": "مراجعة الإحصاءات"
+      }
+    },
+    "admin": {
+      "subtitle": "إشراف شامل على المستخدمين والعروض.",
+      "activityTitle": "عمليات النظام",
+      "stats": {
+        "chiefs": "رؤساء الأقسام",
+        "chiefsSubtext": "الممثلون المعيّنون",
+        "moderation": "المراجعة",
+        "moderationSubtext": "العروض للمراجعة",
+        "users": "المستخدمون",
+        "usersSubtext": "الحسابات المسجلة"
+      },
+      "steps": {
+        "manageChiefs": "إدارة رؤساء الأقسام",
+        "moderateOffers": "مراجعة العروض",
+        "globalConfig": "الإعدادات العامة"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "common": {
+    "logout": "Log Out",
+    "account": "Account",
+    "search": "Search...",
+    "darkMode": "Toggle dark mode",
+    "toggleSidebar": "Toggle sidebar",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "loading": "Loading...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create an account"
+  },
+  "login": {
+    "tagline": "Accelerate your career starting today",
+    "headingPre": "Accelerate your",
+    "headingAccent": "Career",
+    "headingPost": "starting today.",
+    "description": "The platform connecting ambitious students with innovative companies.",
+    "feature1": "Secure and validated internship agreements.",
+    "feature2": "Accelerated recruitment process.",
+    "feature3": "Real-time academic tracking.",
+    "welcomeBack": "Welcome back",
+    "subtitle": "Enter your credentials to access your dashboard.",
+    "email": "Email Address",
+    "emailPlaceholder": "name@university.edu",
+    "emailRequired": "Email address is required",
+    "password": "Password",
+    "passwordRequired": "Password is required",
+    "forgotPassword": "Forgot?",
+    "submit": "Sign In",
+    "submitting": "Signing in...",
+    "noAccount": "Don't have an account?",
+    "createAccount": "Create an account",
+    "errorProfileLoad": "Authenticated, but failed to load profile data.",
+    "errorLogin": "Login failed. Please check your credentials."
+  },
+  "nav": {
+    "principal": "Main",
+    "supervision": "Supervision",
+    "administration": "Administration",
+    "gestion": "Management",
+    "compte": "Account",
+    "student": {
+      "profile": "My Profile",
+      "offers": "Browse Offers",
+      "applications": "My Applications",
+      "internship": "My Internship",
+      "favorites": "Favorites",
+      "evaluations": "Evaluations & Reports",
+      "security": "Security",
+      "help": "Help & Support"
+    },
+    "company": {
+      "profile": "My Profile",
+      "offers": "Manage Offers",
+      "applications": "Applications",
+      "interns": "My Interns",
+      "absences": "Absences",
+      "conventions": "Agreements",
+      "evaluations": "Evaluations",
+      "password": "Password"
+    },
+    "chief": {
+      "overview": "Overview",
+      "conventions": "Validate Agreements",
+      "interns": "Intern Directory",
+      "reports": "Reports",
+      "absences": "Absences",
+      "guide": "Admin Guide",
+      "profile": "My Profile"
+    },
+    "admin": {
+      "overview": "Overview",
+      "chiefs": "Manage Chiefs",
+      "users": "Users",
+      "offers": "Offer Moderation",
+      "evaluations": "Evaluation Audit",
+      "logs": "Activity Log",
+      "settings": "Settings"
+    }
+  },
+  "dashboard": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "nextSteps": "Next Steps",
+    "tip": "Tip of the day",
+    "tipText": "An up-to-date CV increases your response rate by 60%. Remember to check your documents!",
+    "noRecords": "No recent records to display.",
+    "explore": "Explore internHub",
+    "spaces": {
+      "student": "Student Space",
+      "company": "Recruiter Space",
+      "chief": "Academic Space",
+      "admin": "Administration"
+    },
+    "student": {
+      "subtitle": "Track your applications and find your next opportunity.",
+      "activityTitle": "Application Activity",
+      "stats": {
+        "applications": "Applications",
+        "applicationsSubtext": "Active requests",
+        "favorites": "Favorites",
+        "favoritesSubtext": "Saved offers",
+        "profile": "Profile",
+        "profileSubtext": "Completion rate"
+      },
+      "steps": {
+        "uploadCV": "Upload your CV (PDF)",
+        "applyOffers": "Apply to offers",
+        "completeProfile": "Complete your profile"
+      }
+    },
+    "company": {
+      "subtitle": "Here is the status of your offers and talent pipeline.",
+      "activityTitle": "Recent Activity",
+      "stats": {
+        "offers": "My Offers",
+        "offersSubtext": "Active positions",
+        "applications": "Applications",
+        "applicationsSubtext": "Across all offers",
+        "toReview": "To Review",
+        "toReviewSubtext": "Needs your attention"
+      },
+      "steps": {
+        "publishOffer": "Publish a new offer",
+        "reviewApplications": "Review applications",
+        "checkProfile": "Check company profile"
+      }
+    },
+    "chief": {
+      "subtitle": "Here is the status of your department and pending agreements.",
+      "activityTitle": "Academic Events",
+      "stats": {
+        "conventions": "Agreements",
+        "conventionsSubtext": "In the department",
+        "pending": "Pending",
+        "pendingSubtext": "To validate",
+        "active": "Active Internships",
+        "activeSubtext": "In progress"
+      },
+      "steps": {
+        "validateConventions": "Validate agreements",
+        "reviewReports": "Review reports",
+        "checkStats": "Check statistics"
+      }
+    },
+    "admin": {
+      "subtitle": "Global oversight of users and offers.",
+      "activityTitle": "System Operations",
+      "stats": {
+        "chiefs": "Dept. Chiefs",
+        "chiefsSubtext": "Assigned representatives",
+        "moderation": "Moderation",
+        "moderationSubtext": "Offers to review",
+        "users": "Users",
+        "usersSubtext": "Registered accounts"
+      },
+      "steps": {
+        "manageChiefs": "Manage dept. chiefs",
+        "moderateOffers": "Moderate offers",
+        "globalConfig": "Global configuration"
+      }
+    }
+  }
+}

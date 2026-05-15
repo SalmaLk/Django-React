@@ -1,0 +1,168 @@
+{
+  "common": {
+    "logout": "Déconnexion",
+    "account": "Compte",
+    "search": "Rechercher...",
+    "darkMode": "Basculer le mode sombre",
+    "toggleSidebar": "Basculer la barre latérale",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "back": "Retour",
+    "loading": "Chargement...",
+    "noAccount": "Pas encore de compte ?",
+    "createAccount": "Créer un compte"
+  },
+  "login": {
+    "tagline": "Propulsez votre carrière dès aujourd'hui",
+    "headingPre": "Propulsez votre",
+    "headingAccent": "Carrière",
+    "headingPost": "dès aujourd'hui.",
+    "description": "La plateforme de mise en relation entre étudiants ambitieux et entreprises innovantes.",
+    "feature1": "Conventions de stage sécurisées et validées.",
+    "feature2": "Processus de recrutement accéléré.",
+    "feature3": "Suivi pédagogique en temps réel.",
+    "welcomeBack": "Bon retour parmi nous",
+    "subtitle": "Saisissez vos identifiants pour accéder à votre espace.",
+    "email": "Adresse Courriel",
+    "emailPlaceholder": "nom@universite.edu",
+    "emailRequired": "L'adresse courriel est requise",
+    "password": "Mot de Passe",
+    "passwordRequired": "Le mot de passe est requis",
+    "forgotPassword": "Oublié ?",
+    "submit": "Se Connecter",
+    "submitting": "Connexion...",
+    "noAccount": "Pas encore de compte ?",
+    "createAccount": "Créer un compte",
+    "errorProfileLoad": "Authentifié, mais échec du chargement des données de profil.",
+    "errorLogin": "Échec de connexion. Vérifiez vos identifiants."
+  },
+  "nav": {
+    "principal": "Principal",
+    "supervision": "Supervision",
+    "administration": "Administration",
+    "gestion": "Gestion",
+    "compte": "Compte",
+    "student": {
+      "profile": "Mon Profil",
+      "offers": "Recherche d'Offres",
+      "applications": "Suivi Candidatures",
+      "internship": "Mon Stage",
+      "favorites": "Mes Favoris",
+      "evaluations": "Évaluations & Rapports",
+      "security": "Sécurité",
+      "help": "Aide & Support"
+    },
+    "company": {
+      "profile": "Mon profil",
+      "offers": "Gestion des offres",
+      "applications": "Candidatures",
+      "interns": "Mes Stagiaires",
+      "absences": "Absences",
+      "conventions": "Conventions",
+      "evaluations": "Évaluations",
+      "password": "Mot de passe"
+    },
+    "chief": {
+      "overview": "Vue d'ensemble",
+      "conventions": "Validation Conventions",
+      "interns": "Annuaire Stagiaires",
+      "reports": "Rapports",
+      "absences": "Absences",
+      "guide": "Guide Administratif",
+      "profile": "Mon Profil"
+    },
+    "admin": {
+      "overview": "Vue d'ensemble",
+      "chiefs": "Gestion des Chefs",
+      "users": "Utilisateurs",
+      "offers": "Modération Offres",
+      "evaluations": "Audit Évaluations",
+      "logs": "Journal d'Activité",
+      "settings": "Paramètres"
+    }
+  },
+  "dashboard": {
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "evening": "Bonsoir",
+    "nextSteps": "Prochaines Étapes",
+    "tip": "Conseil du jour",
+    "tipText": "Un CV à jour augmente vos chances de réponse de 60%. Pensez à vérifier vos documents !",
+    "noRecords": "Aucun enregistrement récent à afficher.",
+    "explore": "Explorer internHub",
+    "spaces": {
+      "student": "Espace Étudiant",
+      "company": "Espace Recruteur",
+      "chief": "Espace Académique",
+      "admin": "Administration"
+    },
+    "student": {
+      "subtitle": "Suivez vos candidatures et trouvez votre prochaine opportunité.",
+      "activityTitle": "Activité de Candidature",
+      "stats": {
+        "applications": "Candidatures",
+        "applicationsSubtext": "Demandes actives",
+        "favorites": "Favoris",
+        "favoritesSubtext": "Offres enregistrées",
+        "profile": "Profil",
+        "profileSubtext": "Taux de complétion"
+      },
+      "steps": {
+        "uploadCV": "Téléverser votre CV (PDF)",
+        "applyOffers": "Postuler à des offres",
+        "completeProfile": "Compléter votre profil"
+      }
+    },
+    "company": {
+      "subtitle": "Voici l'état de vos offres et de votre pipeline de talents.",
+      "activityTitle": "Activité Récente",
+      "stats": {
+        "offers": "Mes Offres",
+        "offersSubtext": "Postes actifs",
+        "applications": "Candidatures",
+        "applicationsSubtext": "Sur toutes les offres",
+        "toReview": "À réviser",
+        "toReviewSubtext": "Nécessite votre attention"
+      },
+      "steps": {
+        "publishOffer": "Publier une nouvelle offre",
+        "reviewApplications": "Réviser les candidatures",
+        "checkProfile": "Vérifier le profil entreprise"
+      }
+    },
+    "chief": {
+      "subtitle": "Voici l'état de votre département et des conventions en attente.",
+      "activityTitle": "Événements Académiques",
+      "stats": {
+        "conventions": "Conventions",
+        "conventionsSubtext": "Dans le département",
+        "pending": "En attente",
+        "pendingSubtext": "À valider",
+        "active": "Stages actifs",
+        "activeSubtext": "En cours"
+      },
+      "steps": {
+        "validateConventions": "Valider les conventions",
+        "reviewReports": "Réviser les rapports",
+        "checkStats": "Consulter les statistiques"
+      }
+    },
+    "admin": {
+      "subtitle": "Supervision globale des utilisateurs et des offres.",
+      "activityTitle": "Opérations Système",
+      "stats": {
+        "chiefs": "Chefs Dépt.",
+        "chiefsSubtext": "Représentants assignés",
+        "moderation": "Modération",
+        "moderationSubtext": "Offres à réviser",
+        "users": "Utilisateurs",
+        "usersSubtext": "Comptes enregistrés"
+      },
+      "steps": {
+        "manageChiefs": "Gérer les chefs de dépt.",
+        "moderateOffers": "Modérer les offres",
+        "globalConfig": "Configuration globale"
+      }
+    }
+  }
+}
