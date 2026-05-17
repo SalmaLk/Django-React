@@ -13,4 +13,16 @@ media/
 dist/
 *.log
 .DS_Store
-mobile/
+
+# ── React Native / Expo ──────────────────────────────────────────
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/build/
+mobile/ios/build/
+mobile/android/build/
+mobile/android/.gradle/
+mobile/*.jks
+mobile/*.keystore
+mobile/.env
+mobile/.env.local
